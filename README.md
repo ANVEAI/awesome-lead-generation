@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Leadsets](https://www.leadsets.ai) B2B contact and company data API and remote MCP server for AI agents: people and company search, enrichment and email verification.
+
 [VoiceForms](https://voiceforms.anvevoice.app) Voice-powered lead capture forms. 85% completion vs 40% traditional.
 
 ## Contributing
